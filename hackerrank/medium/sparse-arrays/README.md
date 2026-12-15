@@ -44,7 +44,7 @@ $1 \leq |stringList[i]|,|queries[i]| \leq 20$ .
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-15T16:46:30.004Z  
+**Submitted:** 2026-12-15T16:47:23.811Z  
 
 ```py
 #!/bin/python3
@@ -74,10 +74,7 @@ def matchingStrings(stringList, queries):
         count[x] = count.get(x,0) + 1
     
     for q in queries: 
-        if q in count:
-            resultat.append(count[q])
-        else : 
-            resultat.append(0)
+        resultat.append(count.get(q,0))            
             
     return resultat
     
