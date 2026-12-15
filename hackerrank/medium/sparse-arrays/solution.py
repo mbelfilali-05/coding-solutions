@@ -25,10 +25,7 @@ def matchingStrings(stringList, queries):
         count[x] = count.get(x,0) + 1
     
     for q in queries: 
-        if q in count:
-            resultat.append(count[q])
-        else : 
-            resultat.append(0)
+        resultat.append(count.get(q,0))            
             
     return resultat
     
