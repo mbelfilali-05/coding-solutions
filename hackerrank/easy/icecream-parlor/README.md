@@ -55,7 +55,7 @@ Each trip is described as follows:
 **Runtime:** .
  s  
 **Memory:** N/A  
-**Submitted:** 2026-12-15T16:56:11.767Z  
+**Submitted:** 2026-12-15T17:02:22.846Z  
 
 ```py
 #!/bin/python3
@@ -77,12 +77,25 @@ import sys
 
 def icecreamParlor(m, arr):
     # Write your code here
+    """
     n = len(arr)
     
     for i in range(n):
         for j in range(i+1, n):
             if arr[i] + arr[j] == m :
                 return [i+1, j+1]
+    return None
+    """
+    
+    # on peut utiliser hash pour ce type de probleme
+    seen = {}
+    
+    for i, x in enumerate(arr):
+        complement = m - x
+        if complement in seen :
+            return [seen[complement] + 1 , i + 1] #+1 pour 1 indexing
+        seen[x] =  i
+        
     return None
             
 
