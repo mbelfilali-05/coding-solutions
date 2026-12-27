@@ -21,14 +21,14 @@ where *LAT\_N* is the northern latitude and *LONG\_W* is the western longitude.
 **Language:** SQL  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-27T12:21:29.078Z  
+**Submitted:** 2026-12-27T12:21:36.991Z  
 
 ```sql
 /*
 Enter your query here.
 */
 SELECT DISTINCT CITY FROM STATION 
-WHERE CITY IS NOT REGEXP '^[aeiouAEIOU]'
+WHERE NOT CITY REGEXP '^[aeiouAEIOU]'
 ;
 
 ```
